@@ -7,3 +7,4 @@ python -m venv (folder link)/venv
 pip install (package)
 
 ex. pip install numpy 
+hii mai name is ibran siddique 
